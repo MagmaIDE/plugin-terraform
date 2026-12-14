@@ -1,0 +1,4 @@
+# Tree-sitter grammar source for terraform
+repo = "https://github.com/MichaHoffmann/tree-sitter-hcl"
+rev = "64ad62785d442eb4d45df3a1764962dafd5bc98b"
+symbol = "tree_sitter_hcl"
