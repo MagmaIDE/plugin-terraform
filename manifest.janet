@@ -11,7 +11,6 @@
    :entry "main.janet"
    :languages ["terraform"]
    :extensions {"terraform" ["tf" "tfvars"]}
-   :lsp {"terraform" {:markers ["*.tf" ".terraform"] :single-file true :args ["serve"]}}
    :toolchain {:id "terraform.cli"
                :language "terraform"
                :detect ["*.tf"]

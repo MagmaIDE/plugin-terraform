@@ -3,8 +3,6 @@
 # those capabilities when it later fires.
 
 (semantic/register-provider "terraform" "treesitter")
-(semantic/register-provider "terraform" "lsp")
-
 # ── Major mode ───────────────────────────────────────────────────────────────
 
 (major-mode/define "terraform-mode"
@@ -16,8 +14,6 @@
             (option/set-local "indent-width" width))})
 
 # ── Formatting ───────────────────────────────────────────────────────────────
-
-(formatter/register "terraform" {:command "terraform" :args @["fmt" "-"]})
 
 # ── Terraform IDE commands ───────────────────────────────────────────────────
 
@@ -46,3 +42,5 @@
 (keymap/set "space c c" "terraform-validate" :terraform-mode)
 (keymap/set "space c p" "terraform-plan" :terraform-mode)
 (keymap/set "space c i" "terraform-init" :terraform-mode)
+
+(dofile (string (dyn :magma/plugin-dir) "/intel.janet"))
